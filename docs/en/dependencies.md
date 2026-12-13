@@ -31,29 +31,32 @@ The tool works in a plain project.
 
 | Folder | What it holds |
 |---|---|
-| `Assets/CartoonVfxMaker/Core` | Effects, documents and the renderer. No Unity dependency |
+| `Assets/CartoonVfxMaker/Core` | Documents, the renderer and the drawing kit shared by every volume. No Unity dependency |
 | `Assets/CartoonVfxMaker/Editor` | The editor window, the export and the preview tools |
 | `Assets/CartoonVfxMaker/Runtime` | `ToonVfxEvents`, `ToonVfxOneShot`, the glow shader and its material |
-| `Assets/CartoonVfxMaker/Demo` | The demo scene and 60 exported effects |
+| `Assets/CartoonVfxMaker/Vol1/Effects` | The 60 effects of Vol. 1 |
+| `Assets/CartoonVfxMaker/Vol1/Demo` | The demo scene and 60 exported effects |
 | `Assets/Cartoon VFX Maker User` | Your documents and presets, created the first time you save |
 
 The user folder is created for you. Add it to version control if you want to share documents with your team.
 
 ## Assembly definitions
 
-The package ships three assemblies.
+The package ships five assemblies.
 
 | Assembly | Kind | References |
 |---|---|---|
 | `CartoonVfxMaker.Core` | Plain C# | None, not even the engine |
 | `CartoonVfxMaker.Runtime` | Runtime | None |
+| `CartoonVfxMaker.Vol1` | Plain C# | Core |
 | `CartoonVfxMaker.Editor` | Editor only | Core, Runtime, and 2D Sprite when it is installed |
+| `CartoonVfxMaker.Demo` | Runtime, demo only | Runtime |
 
 If your project uses assembly definitions, add a reference to `CartoonVfxMaker.Runtime` from the assembly that uses `ToonVfxEvents` or `ToonVfxOneShot`. Assemblies without definitions see the runtime types automatically.
 
 ## The demo scene
 
-`Assets/CartoonVfxMaker/Demo/Cartoon VFX Demo.unity` plays the exported effects on three targets. It needs no setup and no other package.
+`Assets/CartoonVfxMaker/Vol1/Demo/Cartoon VFX Demo.unity` plays the exported effects on three targets. It needs no setup and no other package.
 
 The demo holds one exported prefab for every effect in the package, with its glow sheet where the effect gives light, so it is also a good place to look at what an export produces.
 
@@ -65,3 +68,5 @@ The demo holds one exported prefab for every effect in the package, with its glo
 4. Export an effect again if you want the improvements in that effect.
 
 An export with a name that already exists updates those files in place, so your scenes keep their references.
+
+Later volumes install beside Vol. 1 in their own `Vol2`, `Vol3` folder and share the editor. Their effects appear in the same window.

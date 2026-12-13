@@ -6,7 +6,9 @@ The editor window shows the effect as a layered document. Each layer is one effe
 
 ![The editor window with three layers: the effect list, the preview, the timeline and the properties](assets/images/overview.png)
 
-## What is in the package
+## What is in Vol. 1
+
+Cartoon VFX Maker comes in volumes. Each volume adds its own effects to the same editor. Vol. 1 holds:
 
 | Item | Count |
 |---|---|
