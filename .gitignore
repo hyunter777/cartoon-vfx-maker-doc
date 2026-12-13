@@ -1,0 +1,8 @@
+/.venv/
+/site/
+/.build/
+/.cache/
+__pycache__/
+*.pyc
+/BRIEF.md
+/RESULT.md

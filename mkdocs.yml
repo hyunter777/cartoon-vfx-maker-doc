@@ -1,0 +1,77 @@
+site_name: Cartoon VFX Maker
+site_description: English manual for the Unity cartoon effect authoring tool.
+site_url: https://hyunter777.github.io/cartoon-vfx-maker-doc/
+repo_url: https://github.com/hyunter777/cartoon-vfx-maker-doc
+edit_uri: ''
+extra:
+  social:
+    - icon: fontawesome/solid/globe
+      link: https://www.flycat.co.kr
+      name: FlyCat
+    - icon: fontawesome/brands/github
+      link: https://github.com/hyunter777/cartoon-vfx-maker-doc/discussions/categories/q-a
+      name: Q&A
+copyright: Copyright © 2026 FlyCat
+docs_dir: docs/en
+site_dir: site
+theme:
+  name: material
+  language: en
+  font: false
+  features:
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+  palette:
+    - scheme: slate
+      primary: indigo
+      accent: light blue
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+    - scheme: default
+      primary: indigo
+      accent: light blue
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+extra_css:
+  - assets/styles.css
+plugins:
+  - search:
+      lang: en
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - pymdownx.details
+  - pymdownx.superfences
+  - tables
+  - toc:
+      permalink: true
+nav:
+  - Start here:
+      - Welcome: index.md
+      - Quick start: quick-start.md
+      - Requirements and setup: dependencies.md
+  - Author effects:
+      - Editor window: editor.md
+      - Export: export.md
+  - Use effects in a game:
+      - Prefabs and runtime: runtime.md
+  - Reference and support:
+      - Effect list: effects.md
+      - FAQ: faq.md
+      - Release notes: changelog.md
+      - Support and licenses: support-license.md
+validation:
+  links:
+    not_found: warn
+    unrecognized_links: warn
+    anchors: warn
+  nav:
+    not_found: warn
+    omitted_files: warn

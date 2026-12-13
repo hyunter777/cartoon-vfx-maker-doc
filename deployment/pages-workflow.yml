@@ -1,0 +1,30 @@
+# Dormant template. Activate only after the publisher approves publication.
+# Builds the manual and publishes it to the gh-pages branch at the repository root.
+name: Publish documentation
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: documentation-pages
+  cancel-in-progress: false
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements.txt
+      - name: Check the sources
+        run: python scripts/check_content.py
+      - name: Build and publish to gh-pages
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          python -m mkdocs gh-deploy --force
+# Pages and Homepage are configured once, by hand, after approval.
+# A push from Actions with the default token may not start a branch-based Pages build.

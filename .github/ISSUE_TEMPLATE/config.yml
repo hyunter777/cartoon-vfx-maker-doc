@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Usage questions (Q&A)
+    url: https://github.com/hyunter777/cartoon-vfx-maker-doc/discussions/categories/q-a
+    about: Ask how to author, export or integrate effects. Mark helpful answers as accepted.
+  - name: Documentation
+    url: https://hyunter777.github.io/cartoon-vfx-maker-doc/
+    about: Read the quick start, requirements, editor guide, export and FAQ.
+  - name: Publisher website
+    url: https://www.flycat.co.kr
+    about: Publisher information and contact details.
