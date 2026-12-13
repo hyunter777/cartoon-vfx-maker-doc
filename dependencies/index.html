@@ -1067,7 +1067,7 @@
 <tbody>
 <tr>
 <td><code>Assets/CartoonVfxMaker/Core</code></td>
-<td>Effects, documents and the renderer. No Unity dependency</td>
+<td>Documents, the renderer and the drawing kit shared by every volume. No Unity dependency</td>
 </tr>
 <tr>
 <td><code>Assets/CartoonVfxMaker/Editor</code></td>
@@ -1078,7 +1078,11 @@
 <td><code>ToonVfxEvents</code>, <code>ToonVfxOneShot</code>, the glow shader and its material</td>
 </tr>
 <tr>
-<td><code>Assets/CartoonVfxMaker/Demo</code></td>
+<td><code>Assets/CartoonVfxMaker/Vol1/Effects</code></td>
+<td>The 60 effects of Vol. 1</td>
+</tr>
+<tr>
+<td><code>Assets/CartoonVfxMaker/Vol1/Demo</code></td>
 <td>The demo scene and 60 exported effects</td>
 </tr>
 <tr>
@@ -1089,7 +1093,7 @@
 </table>
 <p>The user folder is created for you. Add it to version control if you want to share documents with your team.</p>
 <h2 id="assembly-definitions">Assembly definitions<a class="headerlink" href="#assembly-definitions" title="Permanent link">&para;</a></h2>
-<p>The package ships three assemblies.</p>
+<p>The package ships five assemblies.</p>
 <table>
 <thead>
 <tr>
@@ -1110,15 +1114,25 @@
 <td>None</td>
 </tr>
 <tr>
+<td><code>CartoonVfxMaker.Vol1</code></td>
+<td>Plain C#</td>
+<td>Core</td>
+</tr>
+<tr>
 <td><code>CartoonVfxMaker.Editor</code></td>
 <td>Editor only</td>
 <td>Core, Runtime, and 2D Sprite when it is installed</td>
+</tr>
+<tr>
+<td><code>CartoonVfxMaker.Demo</code></td>
+<td>Runtime, demo only</td>
+<td>Runtime</td>
 </tr>
 </tbody>
 </table>
 <p>If your project uses assembly definitions, add a reference to <code>CartoonVfxMaker.Runtime</code> from the assembly that uses <code>ToonVfxEvents</code> or <code>ToonVfxOneShot</code>. Assemblies without definitions see the runtime types automatically.</p>
 <h2 id="the-demo-scene">The demo scene<a class="headerlink" href="#the-demo-scene" title="Permanent link">&para;</a></h2>
-<p><code>Assets/CartoonVfxMaker/Demo/Cartoon VFX Demo.unity</code> plays the exported effects on three targets. It needs no setup and no other package.</p>
+<p><code>Assets/CartoonVfxMaker/Vol1/Demo/Cartoon VFX Demo.unity</code> plays the exported effects on three targets. It needs no setup and no other package.</p>
 <p>The demo holds one exported prefab for every effect in the package, with its glow sheet where the effect gives light, so it is also a good place to look at what an export produces.</p>
 <h2 id="updating">Updating<a class="headerlink" href="#updating" title="Permanent link">&para;</a></h2>
 <ol>
@@ -1128,6 +1142,7 @@
 <li>Export an effect again if you want the improvements in that effect.</li>
 </ol>
 <p>An export with a name that already exists updates those files in place, so your scenes keep their references.</p>
+<p>Later volumes install beside Vol. 1 in their own <code>Vol2</code>, <code>Vol3</code> folder and share the editor. Their effects appear in the same window.</p>
 
 
 
