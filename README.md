@@ -47,8 +47,8 @@ See [SUPPORT.md](SUPPORT.md). Use Q&A for usage questions and Issues for reprodu
 
 ## Publication
 
-**Prepared locally; nothing is published from this repository yet.** The links above are the intended destinations, and a local build does not prove that they are online. Creating or publishing the repository, Pages and Discussions needs the publisher's approval.
+The manual (Vol. 1 and Vol. 2) is published at https://hyunter777.github.io/cartoon-vfx-maker-doc/ from the `gh-pages` branch, built from `main` with MkDocs 1.6.1. Deploy an update with `.venv/Scripts/python.exe -m mkdocs gh-deploy --force --strict` after checking the build with `scripts/build.py`.
 
-`deployment/pages-workflow.yml` is a dormant workflow template, kept outside `.github/workflows` on purpose. Do not activate it before approval. `deployment/welcome.md` is a prepared announcement.
+`deployment/pages-workflow.yml` stays an inactive template, kept outside `.github/workflows` on purpose. Pages is configured by hand to build the `gh-pages` branch root. `deployment/welcome.md` is a prepared announcement.
 
 Copyright © 2026 FlyCat. See [LICENSE](LICENSE) and [support and licenses](docs/en/support-license.md). The site uses system fonts (`font: false`) and ships no font files.
