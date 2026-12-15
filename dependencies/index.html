@@ -1086,6 +1086,14 @@
 <td>The demo scene and 60 exported effects</td>
 </tr>
 <tr>
+<td><code>Assets/CartoonVfxMaker/Vol2/Effects</code></td>
+<td>The 60 effects of Vol. 2 (Vol. 2 package)</td>
+</tr>
+<tr>
+<td><code>Assets/CartoonVfxMaker/Vol2/Demo</code></td>
+<td>The Vol. 2 demo scene and its 60 exported effects</td>
+</tr>
+<tr>
 <td><code>Assets/Cartoon VFX Maker User</code></td>
 <td>Your documents and presets, created the first time you save</td>
 </tr>
@@ -1093,7 +1101,7 @@
 </table>
 <p>The user folder is created for you. Add it to version control if you want to share documents with your team.</p>
 <h2 id="assembly-definitions">Assembly definitions<a class="headerlink" href="#assembly-definitions" title="Permanent link">&para;</a></h2>
-<p>The package ships five assemblies.</p>
+<p>The Vol. 1 package ships the five assemblies below. The Vol. 2 package ships the same Core, Runtime and Editor with <code>CartoonVfxMaker.Vol2</code> (plain C#, references Core) and <code>CartoonVfxMaker.Vol2.Demo</code> (runtime, demo only, references Core and Runtime) in place of the Vol. 1 pair.</p>
 <table>
 <thead>
 <tr>
@@ -1132,8 +1140,8 @@
 </table>
 <p>If your project uses assembly definitions, add a reference to <code>CartoonVfxMaker.Runtime</code> from the assembly that uses <code>ToonVfxEvents</code> or <code>ToonVfxOneShot</code>. Assemblies without definitions see the runtime types automatically.</p>
 <h2 id="the-demo-scene">The demo scene<a class="headerlink" href="#the-demo-scene" title="Permanent link">&para;</a></h2>
-<p><code>Assets/CartoonVfxMaker/Vol1/Demo/Cartoon VFX Demo.unity</code> plays the exported effects on three targets. It needs no setup and no other package.</p>
-<p>The demo holds one exported prefab for every effect in the package, with its glow sheet where the effect gives light, so it is also a good place to look at what an export produces.</p>
+<p><code>Assets/CartoonVfxMaker/Vol1/Demo/Cartoon VFX Demo.unity</code> (Vol. 1) and <code>Assets/CartoonVfxMaker/Vol2/Demo/Cartoon VFX Demo Vol2.unity</code> (Vol. 2) play the exported effects of their volume on three targets. It needs no setup and no other package.</p>
+<p>Each demo holds one exported prefab for every effect of its volume, with its glow sheet where the effect gives light, so it is also a good place to look at what an export produces.</p>
 <h2 id="updating">Updating<a class="headerlink" href="#updating" title="Permanent link">&para;</a></h2>
 <ol>
 <li>Save your documents.</li>
@@ -1142,7 +1150,7 @@
 <li>Export an effect again if you want the improvements in that effect.</li>
 </ol>
 <p>An export with a name that already exists updates those files in place, so your scenes keep their references.</p>
-<p>Later volumes install beside Vol. 1 in their own <code>Vol2</code>, <code>Vol3</code> folder and share the editor. Their effects appear in the same window.</p>
+<p>Volumes install side by side, each in its own <code>Vol1</code>, <code>Vol2</code> folder, and share <code>Core</code>, <code>Editor</code> and <code>Runtime</code>. Import them in any order: the shared folders are the same in every volume of the same release, and their effects appear in the same window. When two volumes come from different releases, import the newer one last so the shared folders are the newest.</p>
 
 
 
