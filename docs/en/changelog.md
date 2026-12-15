@@ -1,5 +1,15 @@
 # Release notes
 
+## Vol. 2 1.0.0
+
+First release of Vol. 2, a separate package on the same editor.
+
+- 60 new cartoon effects in 16 categories: 37 one-shot and 23 looping, each with a default look and three extra looks.
+- New categories include Melee, Sci-Fi and Spawn; no effect is shared with Vol. 1.
+- Its own demo scene with every Vol. 2 effect.
+- The editor window now opens with only Vol. 2 installed; a new document starts with the first installed effect when Impact Burst (Vol. 1) is not there.
+- Works alone or next to Vol. 1 in the same project.
+
 ## 1.0.0
 
 Initial release.

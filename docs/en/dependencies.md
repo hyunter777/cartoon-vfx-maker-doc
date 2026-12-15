@@ -36,13 +36,15 @@ The tool works in a plain project.
 | `Assets/CartoonVfxMaker/Runtime` | `ToonVfxEvents`, `ToonVfxOneShot`, the glow shader and its material |
 | `Assets/CartoonVfxMaker/Vol1/Effects` | The 60 effects of Vol. 1 |
 | `Assets/CartoonVfxMaker/Vol1/Demo` | The demo scene and 60 exported effects |
+| `Assets/CartoonVfxMaker/Vol2/Effects` | The 60 effects of Vol. 2 (Vol. 2 package) |
+| `Assets/CartoonVfxMaker/Vol2/Demo` | The Vol. 2 demo scene and its 60 exported effects |
 | `Assets/Cartoon VFX Maker User` | Your documents and presets, created the first time you save |
 
 The user folder is created for you. Add it to version control if you want to share documents with your team.
 
 ## Assembly definitions
 
-The package ships five assemblies.
+The Vol. 1 package ships the five assemblies below. The Vol. 2 package ships the same Core, Runtime and Editor with `CartoonVfxMaker.Vol2` (plain C#, references Core) and `CartoonVfxMaker.Vol2.Demo` (runtime, demo only, references Core and Runtime) in place of the Vol. 1 pair.
 
 | Assembly | Kind | References |
 |---|---|---|
@@ -56,9 +58,9 @@ If your project uses assembly definitions, add a reference to `CartoonVfxMaker.R
 
 ## The demo scene
 
-`Assets/CartoonVfxMaker/Vol1/Demo/Cartoon VFX Demo.unity` plays the exported effects on three targets. It needs no setup and no other package.
+`Assets/CartoonVfxMaker/Vol1/Demo/Cartoon VFX Demo.unity` (Vol. 1) and `Assets/CartoonVfxMaker/Vol2/Demo/Cartoon VFX Demo Vol2.unity` (Vol. 2) play the exported effects of their volume on three targets. It needs no setup and no other package.
 
-The demo holds one exported prefab for every effect in the package, with its glow sheet where the effect gives light, so it is also a good place to look at what an export produces.
+Each demo holds one exported prefab for every effect of its volume, with its glow sheet where the effect gives light, so it is also a good place to look at what an export produces.
 
 ## Updating
 
@@ -69,4 +71,4 @@ The demo holds one exported prefab for every effect in the package, with its glo
 
 An export with a name that already exists updates those files in place, so your scenes keep their references.
 
-Later volumes install beside Vol. 1 in their own `Vol2`, `Vol3` folder and share the editor. Their effects appear in the same window.
+Volumes install side by side, each in its own `Vol1`, `Vol2` folder, and share `Core`, `Editor` and `Runtime`. Import them in any order: the shared folders are the same in every volume of the same release, and their effects appear in the same window. When two volumes come from different releases, import the newer one last so the shared folders are the newest.

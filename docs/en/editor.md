@@ -44,7 +44,7 @@ Click a row to give the selected layer that effect. The current effect keeps its
 | Section | What it holds |
 |---|---|
 | Effects | The shipped effects of the selected category |
-| **Combos** · layered effects | Six ready-made documents of several layers |
+| **Combos** · layered effects | Six ready-made documents of several layers, made of Vol. 1 effects (shown when Vol. 1 is installed) |
 | My presets | Documents you saved as a preset |
 | My documents | Documents you saved into the project |
 

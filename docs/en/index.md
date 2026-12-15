@@ -6,20 +6,22 @@ The editor window shows the effect as a layered document. Each layer is one effe
 
 ![The editor window with three layers: the effect list, the preview, the timeline and the properties](assets/images/overview.png)
 
-## What is in Vol. 1
+## What is in each volume
 
-Cartoon VFX Maker comes in volumes. Each volume adds its own effects to the same editor. Vol. 1 holds:
+Cartoon VFX Maker comes in volumes. Each volume is its own package with the same editor and its own effects and demo scene. Install one volume or several: the effects of every installed volume appear in the same window.
 
-| Item | Count |
-|---|---|
-| Effects | 60 |
-| Effect categories | 16 |
-| One-shot effects | 44 |
-| Looping effects | 16 |
-| Ready-made combos | 6 |
-| Demo scene | 1 |
+| Item | Vol. 1 | Vol. 2 |
+|---|---|---|
+| Effects | 60 | 60 |
+| Effect categories | 16 | 16 |
+| One-shot effects | 44 | 37 |
+| Looping effects | 16 | 23 |
+| Ready-made combos | 6 | None |
+| Demo scene | 1 | 1 |
 
 Every effect has one default look and three extra looks. A look is a set of colours, not a new effect, so you can switch looks without losing your timing.
+
+Vol. 1 categories:
 
 | Category | Effects |
 |---|---|
@@ -40,9 +42,30 @@ Every effect has one default look and three extra looks. A look is a set of colo
 | Pickup | 2 |
 | UI | 1 |
 
+Vol. 2 categories:
+
+| Category | Effects |
+|---|---|
+| Hit | 3 |
+| Melee | 4 |
+| Explosion | 5 |
+| Fire | 5 |
+| Lightning | 4 |
+| Arcane | 4 |
+| Ice | 4 |
+| Holy | 2 |
+| Dark | 4 |
+| Nature | 4 |
+| Water | 3 |
+| Projectile | 4 |
+| Sci-Fi | 3 |
+| Status | 4 |
+| Pickup | 3 |
+| Spawn | 4 |
+
 The full list with names and ids is on the [effect list](effects.md) page.
 
-A document can hold several layers at once. That is how the combos work: a slash and a spark, a hammer and dust, an explosion and smoke. Layer timing and markers travel with the document, so a combo exports as one clip with its events.
+A document can hold several layers at once. That is how the combos work: a slash and a spark, a hammer and dust, an explosion and smoke. You can mix effects of different volumes in one document. Layer timing and markers travel with the document, so a combo exports as one clip with its events.
 
 ## Start here
 
