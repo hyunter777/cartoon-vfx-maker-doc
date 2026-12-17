@@ -1094,6 +1094,14 @@
 <td>The Vol. 2 demo scene and its 60 exported effects</td>
 </tr>
 <tr>
+<td><code>Assets/CartoonVfxMaker/Vol3/Effects</code></td>
+<td>The 87 effects of Vol. 3 (Vol. 3 package)</td>
+</tr>
+<tr>
+<td><code>Assets/CartoonVfxMaker/Vol3/Demo</code></td>
+<td>The Vol. 3 demo scene and its 87 exported effects</td>
+</tr>
+<tr>
 <td><code>Assets/Cartoon VFX Maker User</code></td>
 <td>Your documents and presets, created the first time you save</td>
 </tr>
@@ -1101,7 +1109,7 @@
 </table>
 <p>The user folder is created for you. Add it to version control if you want to share documents with your team.</p>
 <h2 id="assembly-definitions">Assembly definitions<a class="headerlink" href="#assembly-definitions" title="Permanent link">&para;</a></h2>
-<p>The Vol. 1 package ships the five assemblies below. The Vol. 2 package ships the same Core, Runtime and Editor with <code>CartoonVfxMaker.Vol2</code> (plain C#, references Core) and <code>CartoonVfxMaker.Vol2.Demo</code> (runtime, demo only, references Core and Runtime) in place of the Vol. 1 pair.</p>
+<p>The Vol. 1 package ships the five assemblies below. The Vol. 2 package ships the same Core, Runtime and Editor with <code>CartoonVfxMaker.Vol2</code> (plain C#, references Core) and <code>CartoonVfxMaker.Vol2.Demo</code> (runtime, demo only, references Core and Runtime) in place of the Vol. 1 pair. The Vol. 3 package does the same with <code>CartoonVfxMaker.Vol3</code> and <code>CartoonVfxMaker.Vol3.Demo</code>.</p>
 <table>
 <thead>
 <tr>
@@ -1140,7 +1148,30 @@
 </table>
 <p>If your project uses assembly definitions, add a reference to <code>CartoonVfxMaker.Runtime</code> from the assembly that uses <code>ToonVfxEvents</code> or <code>ToonVfxOneShot</code>. Assemblies without definitions see the runtime types automatically.</p>
 <h2 id="the-demo-scene">The demo scene<a class="headerlink" href="#the-demo-scene" title="Permanent link">&para;</a></h2>
-<p><code>Assets/CartoonVfxMaker/Vol1/Demo/Cartoon VFX Demo.unity</code> (Vol. 1) and <code>Assets/CartoonVfxMaker/Vol2/Demo/Cartoon VFX Demo Vol2.unity</code> (Vol. 2) play the exported effects of their volume on three targets. It needs no setup and no other package.</p>
+<p>Every volume has its own demo scene:</p>
+<table>
+<thead>
+<tr>
+<th>Volume</th>
+<th>Scene</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Vol. 1</td>
+<td><code>Assets/CartoonVfxMaker/Vol1/Demo/Cartoon VFX Demo.unity</code></td>
+</tr>
+<tr>
+<td>Vol. 2</td>
+<td><code>Assets/CartoonVfxMaker/Vol2/Demo/Cartoon VFX Demo Vol2.unity</code></td>
+</tr>
+<tr>
+<td>Vol. 3</td>
+<td><code>Assets/CartoonVfxMaker/Vol3/Demo/Cartoon VFX Demo Vol3.unity</code></td>
+</tr>
+</tbody>
+</table>
+<p>Press Play: the buttons at the bottom step through the effects, and <strong>Auto</strong> runs all of them in turn. A demo needs no setup and no other package.</p>
 <p>Each demo holds one exported prefab for every effect of its volume, with its glow sheet where the effect gives light, so it is also a good place to look at what an export produces.</p>
 <h2 id="updating">Updating<a class="headerlink" href="#updating" title="Permanent link">&para;</a></h2>
 <ol>
@@ -1150,7 +1181,7 @@
 <li>Export an effect again if you want the improvements in that effect.</li>
 </ol>
 <p>An export with a name that already exists updates those files in place, so your scenes keep their references.</p>
-<p>Volumes install side by side, each in its own <code>Vol1</code>, <code>Vol2</code> folder, and share <code>Core</code>, <code>Editor</code> and <code>Runtime</code>. Import them in any order: the shared folders are the same in every volume of the same release, and their effects appear in the same window. When two volumes come from different releases, import the newer one last so the shared folders are the newest.</p>
+<p>Volumes install side by side, each in its own <code>Vol1</code>, <code>Vol2</code> or <code>Vol3</code> folder, and share <code>Core</code>, <code>Editor</code> and <code>Runtime</code>. Import them in any order: the shared folders are the same in every volume of the same release, and their effects appear in the same window. When two volumes come from different releases, import the newer one last so the shared folders are the newest. Vol. 3 1.0.0 brings newer shared folders than Vol. 1 1.0.0 and Vol. 2 1.0.0, so import Vol. 3 after them when you have the choice.</p>
 
 
 
