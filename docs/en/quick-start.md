@@ -6,7 +6,7 @@ This page takes about five minutes. You open the window, pick an effect, tune it
 
 Choose **Tools > Cartoon VFX Maker > Open**. The editor window opens.
 
-On a new project it starts with an Impact Burst document (with only Vol. 2 installed, a Bullet Impact document). When you open the window again, it brings back the document you worked on last.
+On a new project it starts with an Impact Burst document (with only Vol. 2 installed, a Bullet Impact document; with only Vol. 3, a Bird document). When you open the window again, it brings back the document you worked on last.
 
 ![The editor window right after opening, with the Impact Burst document](assets/images/first-open.png)
 

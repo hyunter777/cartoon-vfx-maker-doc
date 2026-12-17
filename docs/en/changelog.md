@@ -1,5 +1,15 @@
 # Release notes
 
+## Vol. 3 1.0.0
+
+First release of Vol. 3: Magic & Elements, a separate package on the same editor.
+
+- 87 new cartoon effects in 17 categories: 35 one-shot and 52 looping, each with a default look and three extra looks.
+- New categories Creatures and Weather; no effect is shared with Vol. 1 or Vol. 2.
+- Its own demo scene with every Vol. 3 effect.
+- The shared renderer is faster, for the effects of every installed volume. The pictures are the same.
+- Works alone or next to the other volumes in the same project.
+
 ## Vol. 2 1.0.0
 
 First release of Vol. 2, a separate package on the same editor.

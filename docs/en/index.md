@@ -10,14 +10,14 @@ The editor window shows the effect as a layered document. Each layer is one effe
 
 Cartoon VFX Maker comes in volumes. Each volume is its own package with the same editor and its own effects and demo scene. Install one volume or several: the effects of every installed volume appear in the same window.
 
-| Item | Vol. 1 | Vol. 2 |
-|---|---|---|
-| Effects | 60 | 60 |
-| Effect categories | 16 | 16 |
-| One-shot effects | 44 | 37 |
-| Looping effects | 16 | 23 |
-| Ready-made combos | 6 | None |
-| Demo scene | 1 | 1 |
+| Item | Vol. 1 | Vol. 2 | Vol. 3: Magic & Elements |
+|---|---|---|---|
+| Effects | 60 | 60 | 87 |
+| Effect categories | 16 | 16 | 17 |
+| One-shot effects | 44 | 37 | 35 |
+| Looping effects | 16 | 23 | 52 |
+| Ready-made combos | 6 | None | None |
+| Demo scene | 1 | 1 | 1 |
 
 Every effect has one default look and three extra looks. A look is a set of colours, not a new effect, so you can switch looks without losing your timing.
 
@@ -62,6 +62,28 @@ Vol. 2 categories:
 | Status | 4 |
 | Pickup | 3 |
 | Spawn | 4 |
+
+Vol. 3 categories:
+
+| Category | Effects |
+|---|---|
+| Creatures | 9 |
+| Weather | 11 |
+| Nature | 7 |
+| Water | 5 |
+| Fire | 2 |
+| Ice | 2 |
+| Lightning | 2 |
+| Arcane | 2 |
+| Holy | 5 |
+| Shadow | 6 |
+| Sci-Fi | 7 |
+| Projectile | 5 |
+| Explosion | 1 |
+| Status | 6 |
+| Spawn | 6 |
+| Pickup | 6 |
+| UI | 5 |
 
 The full list with names and ids is on the [effect list](effects.md) page.
 

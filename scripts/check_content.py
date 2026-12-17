@@ -33,7 +33,7 @@ docs/en/assets/styles.css
 '''.split())
 # BRIEF.md and RESULT.md are the task material for this documentation pass; the
 # workflow template is activated by hand. None of them belongs to the published manual.
-PUBLIC_FILES |= {'docs/en/assets/images/angle-key.png', 'docs/en/assets/images/category-fire.png', 'docs/en/assets/images/combos.png', 'docs/en/assets/images/editor-parts.png', 'docs/en/assets/images/export-window.png', 'docs/en/assets/images/first-open.png', 'docs/en/assets/images/overview.png', 'docs/en/assets/images/prefab-hierarchy.png', 'docs/en/assets/images/properties.png', 'docs/en/assets/images/search-slash.png', 'docs/en/assets/images/sprite-renderer.png'}
+PUBLIC_FILES |= {'docs/en/assets/images/angle-key.png', 'docs/en/assets/images/category-fire.png', 'docs/en/assets/images/combos.png', 'docs/en/assets/images/editor-parts.png', 'docs/en/assets/images/export-window.png', 'docs/en/assets/images/first-open.png', 'docs/en/assets/images/overview.png', 'docs/en/assets/images/prefab-hierarchy.png', 'docs/en/assets/images/properties.png', 'docs/en/assets/images/search-slash.png', 'docs/en/assets/images/sprite-renderer.png', 'docs/en/assets/images/vol3-effects.png', 'docs/en/assets/images/vol3-layers.png'}
 OPTIONAL_PUBLIC_FILES = {'.github/workflows/pages.yml', 'BRIEF.md', 'RESULT.md'}
 IGNORED = {'.git', '.venv', '.build', '.cache', 'site', '__pycache__', '.pytest_cache'}
 

@@ -39,7 +39,7 @@ On Linux and macOS use `.venv/bin/python`. `scripts/build.py` runs `mkdocs build
 | `docs/en/changelog.md` | Release notes |
 | `docs/en/support-license.md` | Support and third-party notices |
 
-Screenshots are not part of this repository yet. Each page marks the places where a picture belongs with an HTML comment such as `<!-- screenshot: the editor window -->`, so a later pass can add them.
+Pictures are in `docs/en/assets/images`. A new picture also goes into the list of public files in `scripts/check_content.py`.
 
 ## Support
 
@@ -47,7 +47,7 @@ See [SUPPORT.md](SUPPORT.md). Use Q&A for usage questions and Issues for reprodu
 
 ## Publication
 
-The manual (Vol. 1 and Vol. 2) is published at https://hyunter777.github.io/cartoon-vfx-maker-doc/ from the `gh-pages` branch, built from `main` with MkDocs 1.6.1. Deploy an update with `.venv/Scripts/python.exe -m mkdocs gh-deploy --force --strict` after checking the build with `scripts/build.py`.
+The manual (Vol. 1, Vol. 2 and Vol. 3) is published at https://hyunter777.github.io/cartoon-vfx-maker-doc/ from the `gh-pages` branch, built from `main` with MkDocs 1.6.1. Deploy an update with `.venv/Scripts/python.exe -m mkdocs gh-deploy --force --strict` after checking the build with `scripts/build.py`.
 
 `deployment/pages-workflow.yml` stays an inactive template, kept outside `.github/workflows` on purpose. Pages is configured by hand to build the `gh-pages` branch root. `deployment/welcome.md` is a prepared announcement.
 
